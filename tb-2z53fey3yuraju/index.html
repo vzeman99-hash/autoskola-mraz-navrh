@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Blakk Barbershop Trutnov – pánské střihy a vousy</title>
+<meta name="description" content="The Blakk Barbershop v Trutnově, Bendlova 195. Pánské střihy a úprava vousů. Objednávky na tel. 734 293 847 nebo zprávou.">
+<!-- DEMO: před spuštěním odstranit noindex (a hlavičku v _headers) -->
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#f6f5f2">
+<meta property="og:title" content="The Blakk Barbershop Trutnov">
+<meta property="og:description" content="Pánské střihy a vousy na Bendlově ulici v Trutnově.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-tight-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarberShop","name":"The Blakk Barbershop","telephone":"+420734293847",
+"address":{"@type":"PostalAddress","streetAddress":"Bendlova 195","postalCode":"541 01","addressLocality":"Trutnov","addressCountry":"CZ"},
+"geo":{"@type":"GeoCoordinates","latitude":50.56473,"longitude":15.91855},
+"sameAs":["https://www.facebook.com/people/The-Blakk-Barbershop/61568741761375/"]}
+</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+<div class="demo" role="note"><b>Návrh webu</b> · ukázka pro The Blakk Barbershop, není oficiálním webem<span class="d-l"> · fotky z jejich Facebooku · údaje označené „doplníme“ zatím chybí</span></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top"><i>The</i>BLAKK</a>
+  <nav aria-label="Hlavní"><ul>
+    <li><a href="#o-nas">O nás</a></li><li><a href="#sluzby">Služby</a></li><li><a href="#prace">Práce</a></li><li><a href="#kontakt">Kontakt</a></li>
+  </ul></nav>
+  <a class="btn sm mag" href="#rezervace">Rezervovat termín</a>
+</header>
+
+<main id="obsah">
+<section class="stage" id="stage" aria-label="Úvod">
+  <div class="sticky" id="top">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <picture class="still"><img src="img/strojek.webp" alt="" width="675" height="1100" fetchpriority="low"></picture>
+    <div class="labels" id="labels" aria-hidden="true">
+      <span id="l-blade">Nože</span><span id="l-lever">Páčka délky</span><span id="l-motor">Motor</span><span id="l-pcb">Elektronika</span><span id="l-batt">Akumulátor</span>
+    </div>
+    <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+  </div>
+
+  <div class="panel hero">
+    <div class="copy">
+      <p class="eyebrow r1">Barbershop · Trutnov</p>
+      <h1 class="split"><span>Střih,</span><span>který <em>sedí.</em></span></h1>
+      <p class="lead r2">Pánské střihy a úprava vousů v prostoru z mramoru a černé na Bendlově ulici. Termín domluvíte jedním telefonátem.</p>
+      <div class="row r3"><a class="btn mag" href="#rezervace">Rezervovat termín</a><a class="btn o" href="tel:+420734293847">734 293 847</a></div>
+    </div>
+    <p class="scrollhint r3" aria-hidden="true"><span></span>Scrolluj</p>
+  </div>
+  <div class="panel step"><div class="copy"><p class="k">01 · Detail</p><h2>Každý střih začíná<br><em>u přesnosti.</em></h2><p>Kontura, přechod, linka vousů. Rozdíl dělají milimetry, které běžně nikdo nevidí, ale každý pozná.</p></div></div>
+  <div class="panel step"><div class="copy"><p class="k">02 · Řemeslo</p><h2>Uvnitř je víc,<br><em>než je vidět.</em></h2><p>Stejně jako u dobrého strojku: dobrý střih je souhra techniky, nástroje a ruky, která ví, co dělá.</p></div></div>
+  <div class="panel step"><div class="copy"><p class="k">03 · Anatomie</p><h2>Rozebráno<br><em>do posledního dílu.</em></h2><p>Nože, motor, páčka pro nastavení délky. Ilustrační 3D model ukazuje, z čeho se skládá nástroj, se kterým se pracuje každý den.</p></div></div>
+  <div class="panel step"><div class="copy"><p class="k">04 · Hotovo</p><h2>Složeno zpátky<br><em>do jednoho střihu.</em></h2><p><a class="btn mag" href="#rezervace">Rezervovat termín</a></p></div></div>
+</section>
+
+<section class="band about" id="o-nas">
+  <div class="about-g">
+    <figure class="ph tall rv"><img src="img/neon-logo.webp" alt="Neonový nápis The Blakk Barbershop s korunkou na zrcadle v provozovně" loading="lazy" width="500" height="720"><figcaption class="tag">Foto z FB profilu provozovny</figcaption></figure>
+    <div class="about-t">
+      <p class="eyebrow">O barbershopu</p>
+      <h2 class="rv">Mramor, černá<br>a <em>klid na detail.</em></h2>
+      <p class="rv">The Blakk je barbershop na Bendlově ulici v Trutnově. Šedý mramor, kulatá zrcadla, černý nábytek a šestiúhelníková světla pod stropem: prostor, kde se střih nedělá na běžícím pásu.</p>
+      <p class="rv">Objednáváte se předem, telefonem nebo zprávou, takže na vás po příchodu nikdo nečeká a vy nečekáte na nikoho.</p>
+      <p class="ph-note rv">Doplníme s majitelem: příběh podniku, rok otevření, filozofie.</p>
+      <dl class="facts rv">
+        <div><dt>Kde</dt><dd>Bendlova 195, Trutnov</dd></div>
+        <div><dt>Objednávky</dt><dd>Telefonem nebo zprávou</dd></div>
+      </dl>
+    </div>
+    <figure class="ph wide rv"><img src="img/interier-zrcadlo.webp" alt="Interiér: mramorová stěna, kulaté zrcadlo a pracovní místo barbera" loading="lazy" width="480" height="600"><figcaption class="tag">Foto z FB profilu provozovny</figcaption></figure>
+  </div>
+</section>
+
+<section class="band svc" id="sluzby">
+  <div class="svc-h"><p class="eyebrow">Služby a ceník</p><h2 class="rv">Čistá práce,<br><em>bez spěchu.</em></h2></div>
+  <ol class="svc-l" id="svc"></ol>
+  <p class="ph-note">Doplníme: přesný seznam služeb, ceny a délky podle ceníku v provozovně. Nic z toho jsme si nevymýšleli.</p>
+</section>
+
+<section class="band work" id="prace">
+  <div class="work-h"><div><p class="eyebrow">Naše práce</p><h2 class="rv">Z křesla<br><em>do zrcadla.</em></h2></div>
+    <div class="ctl"><button class="arr" id="gp" aria-label="Předchozí fotka">←</button><button class="arr" id="gn" aria-label="Další fotka">→</button></div></div>
+  <div class="gal" id="gal" tabindex="0" aria-label="Galerie, posouvej do strany">
+    <figure><img src="img/barber-pri-praci.webp" alt="Barber při práci, odraz v kulatém zrcadle" loading="lazy" width="540" height="960"><figcaption>Při práci</figcaption></figure>
+    <figure><img src="img/interier-stena.webp" alt="Mramorová stěna se dvěma kulatými zrcadly" loading="lazy" width="800" height="510"><figcaption>Pracovní místa</figcaption></figure>
+    <figure><img src="img/interier-kresla.webp" alt="Černá barberská křesla" loading="lazy" width="800" height="600"><figcaption>Křesla</figcaption></figure>
+    <figure><img src="img/neon-logo.webp" alt="Neonový nápis The Blakk" loading="lazy" width="500" height="720"><figcaption>Neon</figcaption></figure>
+    <figure class="empty"><div><b>Místo pro vaše střihy</b><span>Fotky z Instagramu nebo Facebooku doplníme se svolením.</span></div></figure>
+  </div>
+  <p class="tagline">Fotky jsou převzaté z veřejného FB profilu provozovny, jen pro účely návrhu.</p>
+
+  <div class="ba rv" id="ba">
+    <div class="ba-t"><p class="eyebrow">Před a po</p><p>Posuvník pro porovnání střihu. V ostrém webu sem přijdou skutečné fotky před a po.</p></div>
+    <div class="ba-v">
+      <div class="ba-a"><span>Foto před<br><small>doplníme</small></span></div>
+      <div class="ba-b"><span>Foto po<br><small>doplníme</small></span></div>
+      <i class="ba-h" aria-hidden="true"></i>
+      <input type="range" min="0" max="100" value="50" aria-label="Porovnání před a po" id="bar">
+    </div>
+  </div>
+</section>
+
+<section class="band team" id="barberi">
+  <p class="eyebrow">Barbeři</p>
+  <div class="team-g">
+    <figure class="ph empty rv" aria-label="Místo pro portrét barbera">Portrét barbera<br>doplníme</figure>
+    <div class="rv"><h2>Jméno barbera<br><em>doplníme.</em></h2><p>Specializace, praxe a krátké představení doplníme podle podkladů od provozovny. Ke konkrétnímu barberovi se pak dá objednat přímo.</p><a class="btn o" href="tel:+420734293847">Objednat se</a></div>
+  </div>
+</section>
+
+<section class="band reviews" id="recenze">
+  <div class="svc-h"><p class="eyebrow">Recenze</p><h2 class="rv">Co říkají<br><em>zákazníci.</em></h2></div>
+  <div class="rev-g">
+    <div class="rev rv"><p>Místo pro skutečnou recenzi zákazníka.</p><small>Napojíme z Google profilu</small></div>
+    <div class="rev rv"><p>Na Facebooku zatím nemá provozovna žádné hodnocení, proto tu nejsou žádné recenze.</p><small>Stav k 15. 12. 2026</small></div>
+    <div class="rev rv"><p>Vymyšlené recenze nepoužíváme.</p><small>Zásada návrhu</small></div>
+  </div>
+</section>
+
+<section class="band book" id="rezervace">
+  <div class="book-g">
+    <div><p class="eyebrow">Rezervace</p><h2 class="big rv">Rezervovat<br><em>termín.</em></h2></div>
+    <div class="book-c">
+      <a class="opt rv" href="tel:+420734293847"><small>Nejrychlejší</small><b>Zavolat</b><span>+420 734 293 847</span></a>
+      <a class="opt rv" href="https://www.facebook.com/people/The-Blakk-Barbershop/61568741761375/" rel="noopener"><small>Kdykoli</small><b>Napsat zprávu</b><span>přes Facebook</span></a>
+      <button class="opt rv" id="copy" type="button"><small>Na později</small><b>Zkopírovat číslo</b><span id="copyt">734 293 847</span></button>
+      <p class="ph-note">Online rezervace (např. Reservio nebo Noona) se dá napojit sem. Provozovna ji zatím nemá, proto tlačítko nepředstírá, že funguje.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="kontakt">
+  <div class="ct-g">
+    <div>
+      <p class="eyebrow">Kontakt</p>
+      <h2 class="rv">Bendlova 195,<br><em>Trutnov.</em></h2>
+      <div class="row"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=50.56473,15.91855" rel="noopener">Navigovat (Google)</a><a class="btn o" href="https://mapy.cz/zakladni?x=15.91855&amp;y=50.56473&amp;z=17" rel="noopener">Mapy.cz</a></div>
+    </div>
+    <dl class="ct-l">
+      <div><dt>Adresa</dt><dd>Bendlova 195<br>541 01 Trutnov</dd></div>
+      <div><dt>Telefon</dt><dd><a href="tel:+420734293847">+420 734 293 847</a></dd></div>
+      <div><dt>Otevírací doba</dt><dd class="ph-v">doplníme</dd></div>
+      <div><dt>Sítě</dt><dd><a href="https://www.facebook.com/people/The-Blakk-Barbershop/61568741761375/" rel="noopener">Facebook</a><br><span class="ph-v">Instagram doplníme</span></dd></div>
+    </dl>
+    <figure class="ph map rv"><img src="img/interier-kresla.webp" alt="" loading="lazy" width="800" height="600"><figcaption class="pin"><b>The Blakk</b><span>50.5647 N, 15.9186 E</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="final">
+  <p class="eyebrow">The Blakk Barbershop</p>
+  <a class="final-a mag" href="tel:+420734293847"><span>Rezervovat</span> <em>termín</em></a>
+  <p>Zavolejte na 734 293 847</p>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="y">2026</span> The Blakk Barbershop · Bendlova 195, Trutnov</span>
+  <span>Návrh webu, demo verze. Není oficiálním webem provozovny.</span>
+</footer>
+
+<div class="mbar off" id="mbar"><a href="tel:+420734293847">Zavolat</a><a href="#rezervace" class="p">Rezervovat termín</a></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
